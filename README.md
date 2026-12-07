@@ -1,5 +1,12 @@
 # EndlessNet public site
 
+## Аналитика использования
+
+Все HTML-страницы подключают `/metrika.js` со счётчиком Яндекс Метрики
+`114766600`; сбор включён только на `endlessnet.ru`. Цель `site_open_admin`
+фиксирует переход по ссылке на `https://admin.endlessnet.ru` без передачи
+содержимого ссылки. Вебвизор выключен. Проверка включена в `node --test`.
+
 This repository owns the public marketing and documentation site source,
 runtime configuration contract checks and GitHub Pages deployment.
 

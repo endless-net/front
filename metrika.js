@@ -19,5 +19,16 @@
     url: location.href,
     accurateTrackBounce: true,
     trackLinks: true,
+    webvisor: false,
+    params: { surface: "site" },
+  });
+
+  document.addEventListener("click", (event) => {
+    const link = event.target.closest?.("a[href]");
+    if (!link) return;
+    const destination = new URL(link.href, location.href);
+    if (destination.origin === "https://admin.endlessnet.ru") {
+      window.ym(counterId, "reachGoal", "site_open_admin");
+    }
   });
 })();
